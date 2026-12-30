@@ -18,6 +18,7 @@
 
     .row {
       margin-bottom: 8rem;
+      align-items: center;
 
       @include respond(phone) {
         margin-bottom: 4rem;
@@ -184,13 +185,24 @@
       }
 
       & .thumbnail {
-        border: none;
-        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
-        transition: all 0.2s ease-out;
+        border: 1px solid $light-grey;
+        background-color: $white-color;
+        overflow: hidden;
+        aspect-ratio: 16 / 9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         box-shadow: 0 6px 10px rgba(0, 0, 0, 0.08), 0 0 6px rgba(0, 0, 0, 0.05);
         transition: 0.5s transform cubic-bezier(0.155, 1.105, 0.295, 1.12),
           0.5s box-shadow,
           0.5s -webkit-transform cubic-bezier(0.155, 1.105, 0.295, 1.12);
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+          display: block;
+        }
 
         @include respond(phone) {
           border: 1px solid $light-grey;

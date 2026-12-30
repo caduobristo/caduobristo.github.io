@@ -12,6 +12,10 @@ export const translations = {
     aboutP2:
       "Busco impulsionar produtos e negócios através da Ciência e Engenharia de Dados, sempre explorando novas tecnologias. Fora do código, minhas paixões se dividem entre jogos, boa música e um bom livro.",
     projectsTitle: "Projetos",
+    polioneTitle: "PoliOne — Assistente virtual do Policorp Linux",
+    polioneSubtitle: "Projeto profissional · Policorp",
+    polioneDesc:
+      "Assistente virtual de IA integrado ao Policorp Linux para suporte técnico em linguagem natural com anexos de imagem e documentos. Combina cliente desktop nativo em Tauri (Rust e React) com modo flutuante e translúcido, backend FastAPI com streaming SSE, busca vetorial (RAG) em Qdrant, LLMs no Vertex AI e dashboard de observabilidade com agrupamento semântico de tópicos.",
     p1Title: "Transformers de áudio para classificação de efeitos de guitarra",
     p1Subtitle: "Trabalho de Conclusão de Curso",
     p1Desc:
@@ -53,6 +57,10 @@ export const translations = {
     aboutP2:
       "I aim to empower products and businesses through Data Science and Engineering, always exploring emerging technologies. Outside of code, my passions are split between gaming, good music, and a good book.",
     projectsTitle: "Projects",
+    polioneTitle: "PoliOne — Virtual assistant for Policorp Linux",
+    polioneSubtitle: "Professional project · Policorp",
+    polioneDesc:
+      "AI virtual assistant integrated into Policorp Linux for natural-language technical support with image and document attachments. Combines a native Tauri desktop client (Rust and React) with floating and translucent window modes, a FastAPI backend with SSE streaming, vector RAG with Qdrant, Vertex AI LLMs, and an observability dashboard with semantic topic clustering.",
     p1Title: "Audio Transformers for Guitar Effect Classification",
     p1Subtitle: "Bachelor's Thesis",
     p1Desc:
